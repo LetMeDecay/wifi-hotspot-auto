@@ -10,6 +10,7 @@ set "FW=%WINDIR%\Microsoft.NET\Framework64\v4.0.30319"
   /r:"%FW%\System.Drawing.dll" ^
   /r:"%FW%\System.Windows.Forms.dll" ^
   /r:"%FW%\System.Runtime.dll" ^
+  /r:"%FW%\System.Security.dll" ^
   /r:"%WINDIR%\System32\WinMetadata\Windows.Foundation.winmd" ^
   /r:"%WINDIR%\System32\WinMetadata\Windows.Networking.winmd" ^
   src\WifiHotspotAuto.cs
